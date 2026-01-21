@@ -1,0 +1,8 @@
+<extentreports>
+    <configuration>
+        <theme>standard</theme>
+        <documentTitle>eBay Automation Report</documentTitle>
+        <reportName>Search Product – Cucumber Selenium</reportName>
+        <timelineEnabled>true</timelineEnabled>
+    </configuration>
+</extentreports>
